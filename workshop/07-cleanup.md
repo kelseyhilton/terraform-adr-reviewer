@@ -1,6 +1,6 @@
 # 07 · Clean up safely
 
-[Previous](06-configuration-drift.md) · [Home](../README.md) · [Next](08-reflect.md)
+[Previous](06-configuration-drift.md) · [Home](../README.md)
 
 **Goal:** remove only the lab resources, preserve learning evidence and close out access. Save your results and record the current version before destruction. Historical sessions are separate from managed resources.
 
